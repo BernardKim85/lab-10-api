@@ -14,4 +14,7 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+ The Lambda function that it uses is book-analyzer-dev. Chalice created this function because the @app.route() decorator connects to
+the API. So, when a client sends a GET request,
+the API triggers the lambda function which reads
+from MongoDB and returns the data. In contrast, Lab 07 uses the @app.on_s3_event() decorator which creates a different lambda function.
